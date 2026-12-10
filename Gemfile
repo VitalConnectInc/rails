@@ -25,7 +25,7 @@ gem "tailwindcss-rails"
 gem "dartsass-rails"
 gem "solid_cache"
 gem "solid_queue"
-gem "solid_cable"
+gem "solid_cable", ">= 3.0.3"
 gem "kamal", ">= 2.1.0", require: false
 gem "thruster", require: false
 # require: false so bcrypt is loaded only when has_secure_password is used.
@@ -123,7 +123,7 @@ end
 # Active Storage
 group :storage do
   gem "aws-sdk-s3", require: false
-  gem "google-cloud-storage", "~> 1.11", require: false
+  gem "google-cloud-storage", "~> 1.53", ">= 1.53.0", require: false
   gem "azure-storage-blob", "~> 2.0", require: false
 
   gem "image_processing", "~> 1.2"
@@ -131,7 +131,7 @@ end
 
 # Action Mailbox
 gem "aws-sdk-sns", require: false
-gem "webmock"
+gem "webmock", ">= 3.25.0"
 gem "httpclient", github: "nahi/httpclient", branch: "master", require: false
 
 # Add your own local bundler stuff.
@@ -168,4 +168,4 @@ end
 gem "tzinfo-data", platforms: [:windows, :jruby]
 gem "wdm", ">= 0.1.0", platforms: [:windows]
 
-gem "launchy"
+gem "launchy", ">= 3.1.0"
